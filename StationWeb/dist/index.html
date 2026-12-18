@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d0e24">
+<title>Station Arcade · 3D Practice</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="#map" aria-label="Station Arcade station map">
+    <svg viewBox="0 0 44 42" width="41" height="39" fill="none" aria-hidden="true">
+      <defs><linearGradient id="brand" x1="0" y1="0" x2=".75" y2="1"><stop stop-color="#cfbaff"/><stop offset=".45" stop-color="#ac90ff"/><stop offset="1" stop-color="#7662ff"/></linearGradient></defs>
+      <path d="M1.9 32.5 17 5.7c2.2-4 7.7-4 10 0l15 26.8c1.1 2.1-.3 4.5-2.6 4.5H33L22 16.5 11.2 37H4.6c-2.4 0-3.8-2.5-2.7-4.5Z" fill="url(#brand)"/>
+      <path d="m22 25 6.6 12H15.4z" fill="#68ead4"/>
+    </svg>Station Arcade
+  </a>
+  <nav aria-label="Main" id="nav"></nav>
+  <div class="tools">
+    <button id="redactMap" class="reveal-case">Redact</button>
+    <button id="sound" class="tool" aria-label="Mute sound"></button>
+    <button id="settings" class="tool" aria-label="Settings" title="Settings"></button>
+    <span class="divider"></span>
+    <button id="profile" aria-label="Operator profile" title="Operator profile">
+      <svg width="40" height="40" viewBox="0 0 44 44" aria-hidden="true">
+        <defs>
+          <linearGradient id="sky"><stop stop-color="#5845ba"/><stop offset="1" stop-color="#c296ff"/></linearGradient>
+          <linearGradient id="cap" x2=".35" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#bfbfed"/></linearGradient>
+        </defs>
+        <circle cx="22" cy="22" r="21" fill="url(#sky)" stroke="#c5afff" stroke-width="1.2"/>
+        <path d="M10 39q1-11 12-11t12 11q-12 8-24 0" fill="url(#cap)"/>
+        <rect x="7.7" y="7" width="28.6" height="27.6" rx="13.5" fill="url(#cap)"/>
+        <rect x="5" y="17.2" width="34" height="9" rx="3" fill="#7973d3"/>
+        <rect x="9.4" y="13" width="25" height="18.3" rx="8" fill="#211e48" stroke="#eaeaff" stroke-width="1.8"/>
+        <path d="M17 20v4m9-4v4" stroke-linecap="round" stroke-width="2.9" stroke="#77ffff"/>
+        <path d="M15 17c1-1 3-1 4-1" stroke="#7577ad" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+        <rect x="18" y="36" width="8" height="4" rx="1.5" fill="#7775d5"/>
+      </svg>
+    </button>
+  </div>
+</header>
+<main>
+  <section id="world" aria-label="3D station map">
+    <canvas aria-hidden="true"></canvas><canvas aria-hidden="true"></canvas><canvas aria-hidden="true"></canvas><canvas aria-hidden="true"></canvas>
+    <div id="labels"></div>
+  </section>
+  <div id="workspace">
+    <div class="overline" id="workspace-label"></div>
+    <h1><button id="module" aria-haspopup="dialog"></button></h1>
+  </div>
+  <button id="level" aria-label="View level and progress"></button>
+  <section id="list" aria-label="Station list" hidden></section>
+  <div id="dock"></div>
+  <button id="view" class="corner"></button>
+  <button id="controls" class="corner"></button>
+</main>
+<dialog id="panel" aria-labelledby="panelTitle">
+  <div class="bay-top">
+    <button class="tool" id="leaveBay" title="Back to station map (Esc)" aria-label="Back to station map"></button>
+    <div class="bay-path" id="bayPath"></div>
+    <div class="bay-tools"><button class="reveal-case" id="redactBay">Redact</button><span id="bayLevel"></span><button id="baySound" class="tool"></button><button id="bayMotion" class="tool"></button></div>
+  </div>
+  <div class="bay-view">
+    <section class="hologram">
+      <div class="bay-heading"><div id="bayLabel" class="overline"></div><h2 id="panelTitle"></h2></div>
+      <div id="holo" role="group" tabindex="0" aria-label="3D equipment. Drag or use left and right keys to rotate. Home resets the view.">
+        <canvas aria-hidden="true"></canvas><canvas aria-hidden="true"></canvas><canvas aria-hidden="true"></canvas>
+      </div>
+      <div class="orbit-tools">
+        <button id="turnLeft" title="Rotate left" aria-label="Rotate model left"></button>
+        <span id="rotateHelp">Drag to rotate</span>
+        <button id="turnRight" title="Rotate right" aria-label="Rotate model right"></button>
+      </div>
+    <div id="stationRail" role="group" aria-label="Switch station" hidden></div>
+    </section>
+    <div class="rack">
+      <div class="console-rim">
+        <div class="console-face">
+          <div id="missionHeader"></div>
+          <div id="missionContent" class="content"></div>
+          <div class="rail" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</dialog>
+<dialog id="locker" aria-labelledby="chooseTitle"></dialog>
+<dialog id="caseReview" aria-label="Redaction training with fictional documents and simulated body-camera footage">
+  <div class="review-stage">
+    <canvas width="1600" height="900" aria-hidden="true"></canvas>
+    <div class="hit-layer"></div>
+  </div>
+</dialog>
+<div id="notice" role="status"></div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

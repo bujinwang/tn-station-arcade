@@ -1,0 +1,15 @@
+{
+  "name": "audisium-arcade",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test",
+    "standalone": "node standalone.mjs",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "0.1.100",
+    "esbuild": "0.25.12",
+    "linkedom": "0.18.13"
+  }
+}

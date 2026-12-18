@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 27
+  productGUID: 75cdfab1eefd48b59d4bcd645f36b66e
+  companyName: Community Studio
+  productName: Station Arcade
+  defaultScreenWidth: 1600
+  defaultScreenHeight: 900
+  defaultScreenWidthWeb: 1600
+  defaultScreenHeightWeb: 900
+  runInBackground: 0
+  resizableWindow: 1
+  fullscreenMode: 3
+  m_ActiveColorSpace: 0
+  bundleVersion: 1.0.0
+  applicationIdentifier:
+    Standalone: community.station.arcade
+  activeInputHandler: 0
+  usePlayerLog: 1
+  webGLCompressionFormat: 2
+  webGLTemplate: APPLICATION:Default
