@@ -134,6 +134,13 @@ header {
   border-radius: 50%;
   box-shadow: 0 1px 8px #0008;
 }
+.bay-tools .tn-seal {
+  width: 30px;
+  height: 30px;
+  flex: none;
+  border-radius: 50%;
+  box-shadow: 0 1px 8px #0008;
+}
 nav {
   height: 100%;
   position: absolute;
