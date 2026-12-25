@@ -127,6 +127,13 @@ header {
   letter-spacing: -0.91px;
   gap: 10px;
 }
+.brand .tn-seal {
+  width: 36px;
+  height: 36px;
+  flex: none;
+  border-radius: 50%;
+  box-shadow: 0 1px 8px #0008;
+}
 nav {
   height: 100%;
   position: absolute;
