@@ -132,14 +132,14 @@ header {
   height: 36px;
   flex: none;
   border-radius: 50%;
-  box-shadow: 0 1px 8px #0008;
+  box-shadow: 0 0 0 1.5px #d8b86e, 0 1px 8px #0008;
 }
 .bay-tools .tn-seal {
-  width: 30px;
-  height: 30px;
+  width: 34px;
+  height: 34px;
   flex: none;
   border-radius: 50%;
-  box-shadow: 0 1px 8px #0008;
+  box-shadow: 0 0 0 1.5px #d8b86e, 0 1px 8px #0008;
 }
 nav {
   height: 100%;
