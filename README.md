@@ -2,7 +2,9 @@
 
 A prototype built in December 2026 exploring a game-like, 3D "arcade" front end for Technology North's document and film digitization operator workflows (document digitization, film digitization, data entry, body cam).
 
-**Live demo:** https://bujinwang.github.io/tn-station-arcade/ — the standalone 3D web build. Add `?redact=law` or `?redact=video` for the redaction exercises.
+**Live demos:**
+- https://bujinwang.github.io/tn-station-arcade/ — the standalone 3D web build (Three.js). Add `?redact=law` or `?redact=video` for the redaction exercises.
+- https://bujinwang.github.io/tn-station-arcade/unity/ — the **Unity 6.3 WebGL build** of the same training concept, compiled from `StationArcade/` with `Station/Build/Web` (`StationBuild.Web`).
 
 All work items, schedules, scan results, cases, names and scores are synthetic. There is no account, backend, scanner, printer or network call; keep real records out of the simulator.
 
